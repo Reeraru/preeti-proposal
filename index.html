@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Mommy 💚</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Great+Vibes&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="fireworks"></canvas>
+  <div class="aurora"></div>
+  <div class="lightning lightning-a"></div>
+  <div class="lightning lightning-b"></div>
+
+  <audio id="music" loop preload="auto">
+    <source src="assets/music.mp3" type="audio/mpeg">
+  </audio>
+
+  <button id="musicBtn" class="music-btn" aria-label="Toggle music">♪</button>
+
+  <main class="story">
+
+    <!-- 1 -->
+    <section class="slide active" data-slide="0">
+      <div class="stars"></div>
+      <div class="hero-orbit">
+        <div class="name-halo">PREETI</div>
+        <div class="glow-heart">♥</div>
+      </div>
+      <p class="eyebrow">A little universe made just for Preeti</p>
+      <h1>For My<br><span>Preeti</span></h1>
+      <p class="subtitle">my Mommy • my dearest • my kuchu puchu • my jaanu</p>
+      <button class="main-btn next">TAP TO BEGIN <span>→</span></button>
+    </section>
+
+    <!-- 2 -->
+    <section class="slide" data-slide="1">
+      <p class="eyebrow">This little journey is only for you</p>
+      <h2>Are you ready, Preeti?</h2>
+      <div class="giant-heart">♥</div>
+      <p class="soft-copy">Something beautiful is waiting for you.</p>
+      <button class="main-btn next">YES, LET'S GO <span>→</span></button>
+    </section>
+
+    <!-- 3 -->
+    <section class="slide" data-slide="2">
+      <p class="eyebrow">A little garden of thoughts</p>
+      <h2>Five little reasons</h2>
+      <div class="balloon-field">
+        <button class="balloon b1" data-message="You have a heart full of warmth and kindness.">01</button>
+        <button class="balloon b2" data-message="You care in ways that words can't explain.">02</button>
+        <button class="balloon b3" data-message="You make life feel a little more beautiful.">03</button>
+        <button class="balloon b4" data-message="You make people feel heard and understood.">04</button>
+        <button class="balloon b5" data-message="Your innocence and little ways are among my favourite things.">05</button>
+      </div>
+      <div id="reasonCard" class="reason-card">Tap a balloon</div>
+      <button class="main-btn next">MORE SURPRISES <span>→</span></button>
+    </section>
+
+    <!-- 4 -->
+    <section class="slide" data-slide="3">
+      <p class="eyebrow">Little surprises</p>
+      <h2>Pick a little gift</h2>
+      <div class="gifts">
+        <button class="gift" data-gift="A year full of tiny happy moments."><span class="box pink"></span><b>01</b></button>
+        <button class="gift" data-gift="A promise to keep making memories together."><span class="box purple"></span><b>02</b></button>
+        <button class="gift" data-gift="A pocketful of laughter whenever you need it."><span class="box green"></span><b>03</b></button>
+      </div>
+      <div id="giftMessage" class="gift-message">Choose one ✦</div>
+      <button class="main-btn next">OPEN THE LETTER <span>→</span></button>
+    </section>
+
+    <!-- 5 -->
+    <section class="slide letter-slide" data-slide="4">
+      <p class="eyebrow">A letter for you</p>
+      <h2>There is something inside...</h2>
+
+      <button id="letterEnvelope" class="envelope" aria-label="Open letter">
+        <span class="seal">♥</span>
+        <span class="paper-line"></span>
+        <span class="paper-line short"></span>
+        <span class="tap-text">TAP TO OPEN</span>
+      </button>
+
+      <div id="letterPanel" class="letter-panel" aria-hidden="true">
+        <div class="letter-paper">
+          <div id="typedLetter"></div>
+          <span class="cursor">▌</span>
+        </div>
+        <button id="closeLetter" class="small-btn">CLOSE LETTER</button>
+      </div>
+
+      <button class="main-btn next after-letter">ONE LAST SURPRISE <span>→</span></button>
+    </section>
+
+    <!-- 6 -->
+    <section class="slide final-slide" data-slide="5">
+      <div class="confetti"></div>
+      <p class="eyebrow">Preeti, one last thing...</p>
+      <h2>Will you choose me?</h2>
+
+      <div class="teddy-scene">
+        <div class="moon-glow"></div>
+        <div class="teddy">
+          <div class="ear left"></div>
+          <div class="ear right"></div>
+          <div class="head">
+            <div class="eye left-eye"></div>
+            <div class="eye right-eye"></div>
+            <div class="muzzle"><span class="nose"></span></div>
+          </div>
+          <div class="body"></div>
+          <div class="arm left-arm"></div>
+          <div class="arm right-arm"></div>
+          <div class="leg left-leg"></div>
+          <div class="leg right-leg"></div>
+          <div class="bouquet">
+            <span class="flower f1">✿</span>
+            <span class="flower f2">✿</span>
+            <span class="flower f3">✿</span>
+            <span class="flower f4">✿</span>
+            <span class="stem"></span>
+          </div>
+          <div class="ring">
+            <span class="ring-band"></span>
+            <span class="ring-stone">◆</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="proposal-copy">Preeti, my dearest, my kuchu puchu, my jaanu...<br>
+        I choose you. Will you choose me too?</p>
+
+      <div class="proposal-buttons">
+        <button id="yesBtn" class="yes-btn">YES ♥</button>
+        <button id="noBtn" class="no-btn">NO</button>
+      </div>
+      <div id="answer" class="answer"></div>
+    </section>
+
+    <!-- 7 -->
+    <section class="slide ending" data-slide="6">
+      <div class="firework-burst">✦</div>
+      <p class="eyebrow">And so...</p>
+      <h1>To more<br><span>memories</span></h1>
+      <p class="subtitle">with kindness, laughter, care and lots of little moments.</p>
+      <div class="heart-rain"></div>
+      <button class="main-btn restart">PLAY AGAIN ↻</button>
+    </section>
+
+  </main>
+
+  <div class="swipe-hint">swipe / tap / arrow keys</div>
+
+  <div class="progress">
+    <span class="dot active"></span><span class="dot"></span><span class="dot"></span>
+    <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
